@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Dragon Ball Z</title>
+</head>
+<body>
+    <header>Dragon Ball Z</header>
+	<div class="intro">
+		Esta página muestra un listado de personajes de Dragon Ball Z. Al seleccionar uno, verás su imagen y una descripción detallada.
+	</div>
+    <div class="container">
+		<div class="menu">
+            <button>Dragon Ball</button>
+						<ul class="personajes-lista" id="personajes-lista">
+												<li data-id="goku">
+													<img src="https://dragonball-api.com/characters/goku_normal.webp" alt="Goku" class="mini-personaje"> Goku
+													<span class="info-basica">Protagonista saiyajin, noble y fuerte.</span>
+												</li>
+												<li data-id="vegeta">
+													<img src="https://dragonball-api.com/characters/vegeta_normal.webp" alt="Vegeta" class="mini-personaje"> Vegeta
+													<span class="info-basica">Príncipe saiyajin, orgulloso y competitivo.</span>
+												</li>
+												<li data-id="Piccolo">
+													<img src="https://dragonball-api.com/characters/picolo_normal.webp" alt="Piccolo" class="mini-personaje"> Piccolo
+													<span class="info-basica">Namekiano sabio, mentor de Gohan.</span>
+												</li>
+												<li data-id="gohan">
+													<img src="https://dragonball-api.com/characters/gohan.webp" alt="Gohan" class="mini-personaje"> Gohan
+													<span class="info-basica">Hijo de Goku, gran potencial oculto.</span>
+												</li>
+						</ul>
+            </div>
+		<div class="detalle" id="detalle-personaje">
+			<img src="https://web.dragonball-api.com/images-compress/android-icon-192x192.webp" alt="Dragon Ball Z" class="inicio-img">
+			<h2>Dragon Ball Z</h2>
+			<p class="inicio-desc">Bienvenido. Selecciona un personaje del menú para ver su información, imagen y transformaciones.</p>
+		</div>
+</body>
+</html>
+<link rel="stylesheet" href="index.css">
+<script src="index.js"></script>
